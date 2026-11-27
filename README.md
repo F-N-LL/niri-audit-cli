@@ -2,6 +2,17 @@
 
 Small, dependency-light CLI tools for inspecting and maintaining a Fedora desktop running Niri.
 
+## At a glance
+
+```mermaid
+flowchart TD
+  ME["niri-audit<br/>terminal menu"] --> HS["health · services · logs"]
+  ME --> CD["config diff · restart"]
+  ME --> SN["niri-system-audit<br/>read-only snapshot"]
+  TM["systemd user timer<br/>daily, optional"] --> SN
+  SN --> RP[("versions, units, checksums,<br/>outputs, warnings, updates")]
+```
+
 ## Features
 
 - Interactive terminal menu with `niri-audit`
